@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="UpgradePart">
+		<defName>PlutoniumRateUpgrade</defName>
+		<label>Plutonium Processor Rate Upgrade</label>
+		<description>Description text</description>
+		<graphicData>
+			<texPath>Rimatomics/Things/Resources/rodMechanism</texPath>
+		</graphicData>
+		<recipeMaker>
+			<workAmount>5000</workAmount>
+			<recipeUsers>
+				<li>TableRimatomicsMachining</li>
+			</recipeUsers>
+		</recipeMaker>
+		<costList>
+			<ComponentIndustrial>4</ComponentIndustrial>
+			<ComponentSpacer>2</ComponentSpacer>
+			<Steel>50</Steel>
+		</costList>
+	</ThingDef>
+</Defs>

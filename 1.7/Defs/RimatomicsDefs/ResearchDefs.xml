@@ -44,4 +44,57 @@
             <li>ReactorCoreFast</li>
         </Unlocks>
     </Def>
+	
+	
+	
+	<Def Class="Rimatomics.RimatomicResearchDef">
+		<defName>FuelReprocessingUpgrade</defName>
+		<ResearchLabel>Fuel Reprocessing Acceleration</ResearchLabel>
+		<ProjTypeLabel>Production</ProjTypeLabel>
+		<ResearchDesc>Description text</ResearchDesc>
+		<ResearchDescDisc>Description disc</ResearchDescDisc>
+		<price>3000</price>
+		<Screenshot>Rimatomics/Research/plutonium</Screenshot>
+		<previewImageURL>Rimatomics/Things/RimatomicsBuildings/plutoniumProc</previewImageURL>
+		<Steps>
+			<li>FuelReprocessingUpgrade1</li>
+			<li>FuelReprocessingUpgrade2</li>
+		</Steps>
+		<prerequisites>
+			<li>Plutonium</li>
+		</prerequisites>
+	</Def>
+	
+	<Def Class="Rimatomics.ResearchStepDef">
+		<defName>FRU1</defName>
+		<PointCost>5000</PointCost>
+		<label>Label 1</label>
+		<description>description text</description>
+		<WorkType>Research</WorkType>
+		<SkillLevel>10</SkillLevel>
+		<FacilityFailures>
+			<li>Failure_ArcDischarge</li>
+			<li>Failure_BlindingFlash</li>
+			<li>Failure_Overvoltage</li>
+			<li>Failure_RadiationLeak</li>
+		</FacilityFailures>
+	</Def>
+	
+	<Def Class="Rimatomics.ResearchStepDef">
+		<defName>FRU2</defName>
+		<PointCost>3500</PointCost>
+		<label>Label 2</label>
+		<description>description text</description>
+		<WorkType>Research</WorkType>
+		<SkillLevel>10</SkillLevel>
+		<FacilityFailures>
+			<li>Failure_ArcDischarge</li>
+			<li>Failure_BlindingFlash</li>
+			<li>Failure_Overvoltage</li>
+			<li>Failure_RadiationLeak</li>
+		</FacilityFailures>
+		<Unlocks>
+			<li>PlutoniumRateUpgrade</li>
+		</Unlocks>
+	</Def>
 </Defs>
