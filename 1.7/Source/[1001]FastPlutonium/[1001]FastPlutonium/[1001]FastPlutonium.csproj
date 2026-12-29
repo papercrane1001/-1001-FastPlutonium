@@ -19,9 +19,15 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+    </Reference>
     <Reference Include="Assembly-CSharp">
       <HintPath>..\..\..\..\..\..\Assembly-CSharp.dll</HintPath>
       <Private>False</Private>
+    </Reference>
+    <Reference Include="HarmonyMod">
+      <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\2009463077\1.7\Assemblies\HarmonyMod.dll</HintPath>
     </Reference>
     <Reference Include="Rimatomics">
       <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\1127530465\1.7\Assemblies\Rimatomics.dll</HintPath>

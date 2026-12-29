@@ -96,5 +96,8 @@
 		<Unlocks>
 			<li>PlutoniumRateUpgrade</li>
 		</Unlocks>
+		<RecipeUnlocks>
+			<li>Make_PlutoniumRateUpgrade</li>
+		</RecipeUnlocks>
 	</Def>
 </Defs>
