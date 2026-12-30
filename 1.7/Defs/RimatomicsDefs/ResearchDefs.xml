@@ -50,7 +50,12 @@
 	<Def Class="Rimatomics.RimatomicResearchDef">
 		<defName>FuelReprocessingUpgrade</defName>
 		<ResearchLabel>Fuel Reprocessing Acceleration</ResearchLabel>
-		<ProjTypeLabel>Production</ProjTypeLabel>
+		<ProjTypeLabel>Upgrade</ProjTypeLabel>
+		<Upgrade>false</Upgrade>
+		<part>PlutoniumRateUpgrade</part>
+		<stats>
+			<li>Increases the speed of plutonium production</li>
+		</stats>
 		<ResearchDesc>Description text</ResearchDesc>
 		<ResearchDescDisc>Description disc</ResearchDescDisc>
 		<price>3000</price>

@@ -5,25 +5,27 @@
 		<match Class="PatchOperationAdd">
 			<xpath>/Defs/ThingDef[defName="PlutoniumProcessor"]/comps</xpath>
 			<value>
-				<li Class="Rimatomics.CompProperties_Upgradable">
-					<upgrades>
-						<li>
-							<project>FuelReprocessingUpgrade</project>
-						</li>
-					</upgrades>
-				</li>
+					<li Class="Rimatomics.CompProperties_Upgradable">
+						<upgrades>
+							<li>
+								<project>FuelReprocessingUpgrade</project>
+							</li>
+						</upgrades>
+					</li>
 			</value>
 		</match>
 		<nomatch Class="PatchOperationAdd">
 			<xpath>/Defs/ThingDef[defName="PlutoniumProcessor"]</xpath>
 			<value>
-				<li Class="Rimatomics.CompProperties_Upgradable">
-					<upgrades>
-						<li>
-							<project>FuelReprocessingUpgrade</project>
-						</li>
-					</upgrades>
-				</li>
+				<comps>
+					<li Class="Rimatomics.CompProperties_Upgradable">
+						<upgrades>
+							<li>
+								<project>FuelReprocessingUpgrade</project>
+							</li>
+						</upgrades>
+					</li>
+				</comps>
 			</value>
 		</nomatch>
 	</Operation>
