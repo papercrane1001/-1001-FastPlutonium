@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationConditional">
+		<xpath>/Defs/ThingDef[defName="PlutoniumProcessor"]/comps</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>/Defs/ThingDef[defName="PlutoniumProcessor"]/comps</xpath>
+			<value>
+				<li Class="Rimatomics.CompProperties_Upgradable">
+					<upgrades>
+						<li>
+							<project>FuelReprocessingUpgrade</project>
+						</li>
+					</upgrades>
+				</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>/Defs/ThingDef[defName="PlutoniumProcessor"]</xpath>
+			<value>
+				<li Class="Rimatomics.CompProperties_Upgradable">
+					<upgrades>
+						<li>
+							<project>FuelReprocessingUpgrade</project>
+						</li>
+					</upgrades>
+				</li>
+			</value>
+		</nomatch>
+	</Operation>
+</Patch>

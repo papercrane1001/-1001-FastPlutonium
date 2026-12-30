@@ -14,7 +14,7 @@
             <li>FBR2</li>
         </Steps>
 		<prerequisites>
-            <li>NuclearReactor</li>
+            <li>AdvReactor</li>
         </prerequisites>
 	</Def>
 	
@@ -57,8 +57,8 @@
 		<Screenshot>Rimatomics/Research/plutonium</Screenshot>
 		<previewImageURL>Rimatomics/Things/RimatomicsBuildings/plutoniumProc</previewImageURL>
 		<Steps>
-			<li>FuelReprocessingUpgrade1</li>
-			<li>FuelReprocessingUpgrade2</li>
+			<li>FRU1</li>
+			<li>FRU2</li>
 		</Steps>
 		<prerequisites>
 			<li>Plutonium</li>
@@ -93,9 +93,6 @@
 			<li>Failure_Overvoltage</li>
 			<li>Failure_RadiationLeak</li>
 		</FacilityFailures>
-		<Unlocks>
-			<li>PlutoniumRateUpgrade</li>
-		</Unlocks>
 		<RecipeUnlocks>
 			<li>Make_PlutoniumRateUpgrade</li>
 		</RecipeUnlocks>
