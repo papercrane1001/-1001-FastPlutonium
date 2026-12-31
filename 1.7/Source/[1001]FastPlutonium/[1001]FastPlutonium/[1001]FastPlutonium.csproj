@@ -5,7 +5,8 @@
     <RootNamespace>_1001_FastPlutonium</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <BaseOutputPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\[1001]FastPlutonium\1.7\Assemblies</BaseOutputPath>
+    <OutputPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\[1001]FastPlutonium\1.7\Assemblies</OutputPath>
+	  <AppendTargetFrameworkToOutputPath>False</AppendTargetFrameworkToOutputPath>
     <ProduceReferenceAssembly>True</ProduceReferenceAssembly>
   </PropertyGroup>
 
@@ -21,6 +22,7 @@
   <ItemGroup>
     <Reference Include="0Harmony">
       <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+	  <Private>False</Private>
     </Reference>
     <Reference Include="Assembly-CSharp">
       <HintPath>..\..\..\..\..\..\Assembly-CSharp.dll</HintPath>
@@ -28,6 +30,7 @@
     </Reference>
     <Reference Include="HarmonyMod">
       <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\2009463077\1.7\Assemblies\HarmonyMod.dll</HintPath>
+	  <Private>False</Private>
     </Reference>
     <Reference Include="Rimatomics">
       <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\1127530465\1.7\Assemblies\Rimatomics.dll</HintPath>
