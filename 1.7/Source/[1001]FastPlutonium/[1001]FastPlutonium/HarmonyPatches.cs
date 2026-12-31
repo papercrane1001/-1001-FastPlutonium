@@ -19,9 +19,13 @@ namespace _1001_FastPlutonium
             try
             {
                 var UG = instance.GetComp<CompUpgradable>();
+                Log.Message("Point1");
                 if (UG.HasUpgrade(PC1001DefOf.plutoniumRateUpgradeDef))
                 {
+                    Log.Message("Point2");
+                    Log.Message(__result.ToString());
                     __result = 0.0004f;
+                    Log.Message(__result.ToString());
                 }
             }
             catch
