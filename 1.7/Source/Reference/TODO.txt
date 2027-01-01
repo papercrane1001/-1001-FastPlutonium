@@ -1,0 +1,12 @@
+Misc
+.bat file to automate moving the dll
+
+double waste when the Plutonium processor upgrade is installed, see Building_PlutoniumProc.cs, TakeOutFuel.
+
+
+
+
+
+Bring in Adv Heatsink
+[Release]
+AI upgrade for weapons thingy

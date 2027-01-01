@@ -4,8 +4,8 @@
 		<defName>FastBreederReactor</defName>
 		<ResearchLabel>Fast Breeder Reactor</ResearchLabel>
 		<ProjTypeLabel>Research Facility</ProjTypeLabel>
-		<ResearchDesc>The Fast Breeder Reactor is an adaptation of the CoreA reactor with accelerated formation of Plutonium.  Unfortunately, each is still only capable of producing around than 200kW of power when fully fueled.</ResearchDesc>
-		<ResearchDescDisc>The Fast Breeder Reactor has been fully researched and is ready for deployment. Good luck with all those RTG's you're planning to make!     ...that's what you're planning to make, right?</ResearchDescDisc>
+		<ResearchDesc>The Fast Breeder Reactor is an adaptation of the CoreA reactor with accelerated formation of Plutonium.  Unfortunately, each is still only capable of producing around 200kW of power when fully fueled.</ResearchDesc>
+		<ResearchDescDisc>The Fast Breeder Reactor has been fully researched and is ready for deployment. Good luck with all those RTGs you're planning to make!     ...that's what you're planning to make, right?</ResearchDescDisc>
 		<price>7000</price>
 		<Screenshot>Rimatomics/Research/reactor</Screenshot>
 		<previewImageURL>Rimatomics/Things/RimatomicsBuildings/CoreA</previewImageURL>
@@ -51,13 +51,13 @@
 		<defName>FuelReprocessingUpgrade</defName>
 		<ResearchLabel>Fuel Reprocessing Acceleration</ResearchLabel>
 		<ProjTypeLabel>Upgrade</ProjTypeLabel>
-		<Upgrade>false</Upgrade>
+		<Upgrade>true</Upgrade>
 		<part>PlutoniumRateUpgrade</part>
 		<stats>
-			<li>Increases the speed of plutonium production</li>
+			<li>Increases the speed of plutonium production.  Might have unintended effects.</li>
 		</stats>
-		<ResearchDesc>Description text</ResearchDesc>
-		<ResearchDescDisc>Description disc</ResearchDescDisc>
+		<ResearchDesc>What if we could super-charge the fuel reprocessor using spacer tech?</ResearchDesc>
+		<ResearchDescDisc>That's running pretty fast, but it's also generating a lot more waste.  I hope there isn't a problem with storing a bunch of Plutonium.</ResearchDescDisc>
 		<price>3000</price>
 		<Screenshot>Rimatomics/Research/plutonium</Screenshot>
 		<previewImageURL>Rimatomics/Things/RimatomicsBuildings/plutoniumProc</previewImageURL>
@@ -73,8 +73,8 @@
 	<Def Class="Rimatomics.ResearchStepDef">
 		<defName>FRU1</defName>
 		<PointCost>5000</PointCost>
-		<label>Label 1</label>
-		<description>description text</description>
+		<label>Research Beta Decay</label>
+		<description>A skilled researcher needs to study how beta decay works in theory</description>
 		<WorkType>Research</WorkType>
 		<SkillLevel>10</SkillLevel>
 		<FacilityFailures>
@@ -88,8 +88,8 @@
 	<Def Class="Rimatomics.ResearchStepDef">
 		<defName>FRU2</defName>
 		<PointCost>3500</PointCost>
-		<label>Label 2</label>
-		<description>description text</description>
+		<label>Experiment with Beta Decay</label>
+		<description>A skilled researcher needs to study how beta decay works in practice</description>
 		<WorkType>Research</WorkType>
 		<SkillLevel>10</SkillLevel>
 		<FacilityFailures>

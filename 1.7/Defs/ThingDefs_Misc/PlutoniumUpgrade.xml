@@ -3,7 +3,7 @@
 	<ThingDef ParentName="UpgradePart">
 		<defName>PlutoniumRateUpgrade</defName>
 		<label>Plutonium Processor Rate Upgrade</label>
-		<description>Description text</description>
+		<description>Makes the Fuel Reprocessor go fast and generate more waste.</description>
 		<graphicData>
 			<texPath>Rimatomics/Things/Resources/rodMechanism</texPath>
 		</graphicData>
