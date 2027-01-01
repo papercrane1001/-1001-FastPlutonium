@@ -25,30 +25,49 @@ namespace _1001_FastPlutonium
         [HarmonyPostfix]
         public static void Postfix(Building_PlutoniumProc __instance, ref float __result)
         {
-            //Rimatomics.Building_Obelisk
-            //if (this.UG.HasUpgrade(DubDef.BeamSplitter))
-            //public CompUpgradable UG;
-            //UG = GetComp<CompUpgradable>();
             try
             {
                 CompUpgradable? UG = __instance.GetComp<CompUpgradable>();
                 if(UG != null)
                 {
-                    //Log.Message("Point1");
                     if (UG.HasUpgrade(PC1001DefOf.PlutoniumRateUpgrade))
                     {
-                        //Log.Message("Point2");
-                        //Log.Message(__result.ToString());
                         __result = 0.0004f;
-                        //Log.Message(__result.ToString());
                     }
                 }
-                
             }
             catch
             {
                 throw new Exception("Fault belongs to FastPlutonium mod, PlutoniumProcPatch class");
             }
+        }
+    }
+    [HarmonyPatch(typeof(Building_PlutoniumProc), "TakeOutFuel", MethodType.Normal)]
+    public static class PlutoniumProcWastePatch
+    {
+        [HarmonyPostfix]
+        public static void Postfix(Building_PlutoniumProc __instance, ref Thing __result)
+        {
+            if (!__instance.Fermented)
+            {
+                return;
+            }
+            CompUpgradable? UG = __instance.GetComp<CompUpgradable>();
+            if (UG != null)
+            {
+                if (UG.HasUpgrade(PC1001DefOf.PlutoniumRateUpgrade))
+                {
+                    //Thing thing3 = ThingMaker.MakeThing(DubDef.NuclearWaste, null);
+                    //thing3.stackCount = __instance.rodcount;
+                    //__instance.Reset(); //Reset is not public
+                    if (__result.stackCount > 0)
+                    {
+                        __result.stackCount = __result.stackCount * 3;
+                    }
+                    //__result = thing3;
+                }
+            }
+            
         }
     }
 }

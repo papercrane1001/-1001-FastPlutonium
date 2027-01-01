@@ -5,7 +5,7 @@ namespace _1001_FastPlutonium
 {
     public class FastBreederReactor:Rimatomics.reactorCore
     {
-        public override int SlotCount => 21; //May need to be 21 to avoid problems
+        public override int SlotCount => 21; //To line up with the graphics, should be 21, but right now it puts all the lights in one spot anyway
         public override bool IsBreeder => true;
 
         public override ThingDef PoppedCoreDef => ThingDef.Named("PoppedReactorCoreA");
