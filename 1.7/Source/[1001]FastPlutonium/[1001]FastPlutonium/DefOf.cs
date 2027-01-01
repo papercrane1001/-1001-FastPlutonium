@@ -12,7 +12,7 @@ namespace _1001_FastPlutonium
     public static class PC1001DefOf
     {
         //Should this be PlutoniumRateUpgrade?
-        public static ThingDef plutoniumRateUpgradeDef;
+        public static ThingDef PlutoniumRateUpgrade;
         static PC1001DefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(PC1001DefOf));
